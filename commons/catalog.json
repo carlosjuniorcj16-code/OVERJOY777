@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0",
-  "project": "OVERJOY777",
+  "project": "OVERJOY",
   "items": [
     {
       "id": "knowledge-commons",
-      "title": "Knowledge Commons",
+      "title": "Knowledge & Discovery",
       "status": "seed",
-      "description": "Open learning paths, research notes, explainers and practical guides.",
+      "description": "Open learning paths, research, practical wisdom and tools for understanding our world.",
       "license": "CC-BY-4.0"
     },
     {
       "id": "tools-commons",
-      "title": "Tools Commons",
+      "title": "Tools & Invention",
       "status": "seed",
-      "description": "Free and open tools, reusable software and community infrastructure.",
+      "description": "Free software, useful technologies and shared infrastructure that expand what people can do.",
       "license": "per-item"
     },
     {
       "id": "care-capability",
       "title": "Care & Capability",
       "status": "seed",
-      "description": "Skill-sharing, mutual-aid practices and community capacity resources.",
+      "description": "Skill-sharing, mutual aid and community practices that help everyone become more capable.",
       "license": "per-item"
     }
   ]
